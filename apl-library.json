@@ -1,0 +1,20 @@
+{
+  "name": "aiounittest",
+  "package": "aiounittest",
+  "version": "1.0.0",
+  "title": "مكتبة aiounittest — مكتبة aiounittest للغة APL للغة APL",
+  "description": "مكتبة aiounittest للغة APL. كلمات عربية للغة APL تلف حزمة aiounittest.",
+  "entry": "aiounittest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiounittest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiounittest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiounittest"
+}
