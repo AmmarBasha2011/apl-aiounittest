@@ -3,7 +3,7 @@
  "package": "aiounittest",
  "version": "1.0.0",
  "title": "مكتبة aiounittest للغة APL",
- "description": "مكتبة aiounittest للغة APL. كلمات عربية للغة APL تلف حزمة aiounittest.",
+ "description": "اختبار الكود غير المتزامن بأسماء عربية: حالات الاختبار، وحلقة الأحداث، ومحاكاة التكرارات.",
  "entry": "aiounittest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
